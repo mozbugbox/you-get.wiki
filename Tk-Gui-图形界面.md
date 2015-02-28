@@ -1,6 +1,6 @@
 GUI Tk Interface
 ================
-Checkout **branch [gui-tk](/mozbugbox/you-get/tree/gui-tk)** and do:
+Checkout **branch [gui-tk](/mozbugbox/you-get/tree/gui-tk "gui-tk branch")** and do:
 
 ```sh
     $ ./you-get-tk
@@ -11,4 +11,5 @@ the Python/Tk, which is shipped with Python distribution.
 
 Screen
 ======
-[[images/you-get-tk-001.png]]
+[ [[images/you-get-tk-001.png]] ](images/you-get-tk-001.png "Full Image")
+
