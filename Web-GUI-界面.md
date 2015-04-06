@@ -1,4 +1,9 @@
-```bash
+## Depends ##
+* [bottle.py](https://pypi.python.org/pypi/bottle): `pip install bottle`
+
+
+## Usage ##
+```sh
 $ ./you-get-web -h
 usage: you-get-web [-h] [--version] [-c CONFIG] [-o OUTPUT_DIR] [-d DATA_DIR]
                    [-s SERVER_TYPE] [-i HOST] [-p PORT] [-D]
