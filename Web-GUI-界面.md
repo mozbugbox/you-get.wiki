@@ -33,4 +33,4 @@ Bottle v0.12.7 server starting up (using WSGIRefServer(server_class=<class 'you_
 Listening on http://localhost:8080/
 Hit Ctrl-C to quit.
 ```
-You should visit (http://localhost:8080/html/) for the front page of the simple builtin Web GUI. Notice the `html/` in the URL.
+You should visit <http://localhost:8080/html/> for the front page of the simple builtin Web GUI. Notice the `html/` in the URL.
