@@ -1,3 +1,6 @@
+## Installation ##
+Checkout the [mozbugbox gui-web](/mozbugbox/you-get/tree/gui-web) branch using git.
+
 ## Depends ##
 * [bottle.py](https://pypi.python.org/pypi/bottle): `pip install bottle`
 
